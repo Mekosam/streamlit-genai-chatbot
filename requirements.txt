@@ -1,0 +1,5 @@
+streamlit==1.29.0       # to create user interface
+altair==4.2.2
+python-dotenv     # to put keys in env file for security like angular
+langchain-community      # in intstall langchain frame work libraries
+langchain-groq      # to installl groq if required use openAI/Gemini AI
